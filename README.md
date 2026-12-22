@@ -1,48 +1,82 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=FF003C&section=header&text=Md%20Ayubul%20Haque&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%7C%20ML%20Student&descAlignY=60"/>
-</p>
+&#x20;\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:0284C7&height=230&section=header&text=Md%20Ayubul%20Haque&fontSize=48&fontColor=E2E8F0&fontAlignY=38&desc=AI%20%7C%20ML%20Student%20%7C%20Developer&descSize=17&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1120,50:172554,100:0284C7\&height=230\&section=header\&text=Md%20Ayubul%20Haque\&fontSize=48\&fontColor=E2E8F0\&fontAlignY=38\&desc=AI%20%7C%20ML%20Student%20%7C%20Developer\&descSize=17\&descAlignY=58\&animation=fadeIn)"/>
+\</p>
 
+\<h3 align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=AI%2FML+Student;Learning+Python+%26+C;Exploring+Artificial+Intelligence;Building+Projects+and+Learning+Every+Day;Future+Software+Developer](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=19\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=AI%2FML+Student;Learning+Python+%26+C;Exploring+Artificial+Intelligence;Building+Projects+and+Learning+Every+Day;Future+Software+Developer)" />
+\</h3>
 
-<p align="center">
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&center=true&vCenter=true&width=650&color=B22222&lines=AI%2FML+Student;Currently+Learning+C+Programming;Future+DSA+Learner" />
-</p>
-
----
-
-🎓 AI/ML Student at **Symbiosis School of Technology**
-
-🌱 Currently learning **C Programming**
-
-🎯 Next: **Data Structures & Algorithms**
-
-💻 Interested in **Artificial Intelligence, Machine Learning, and Software Development**
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Artificial%20Intelligence-0B1120?style=flat-square&logo=probot&logoColor=38BDF8](https://img.shields.io/badge/Focus-Artificial%20Intelligence-0B1120?style=flat-square\&logo=probot\&logoColor=38BDF8)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Learning-DSA-0B1120?style=flat-square&logo=leetcode&logoColor=38BDF8](https://img.shields.io/badge/Learning-DSA-0B1120?style=flat-square\&logo=leetcode\&logoColor=38BDF8)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Location-India-0B1120?style=flat-square&logo=googlemaps&logoColor=38BDF8](https://img.shields.io/badge/Location-India-0B1120?style=flat-square\&logo=googlemaps\&logoColor=38BDF8)"/>
+\</p>
 
 ---
 
-### 🛠️ Technologies
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,vscode,git,github" />
-  <img src="https://upload.wikimedia.org/wikipedia/en/d/d2/Sublime_Text_3_logo.png" height="48" alt="Sublime Text"/>
-</p>
+```python
+class Ayub:
+    def __init__(self):
+        self.name = "Md Ayubul Haque"
+        self.education = "B.Tech AI/ML"
+        self.college = "Symbiosis School of Technology"
+        self.currently_learning = ["C", "Python"]
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Software Development"
+        ]
+        self.next_goal = "Data Structures & Algorithms"
+
+    def introduce(self):
+        return "Learning, building, and improving every day."
+
+
+me = Ayub()
+```
 
 ---
-### 📫 Connect
 
-<p align="center">
-  <a href="https://github.com/mdaybhaq">
-    <img src="https://img.shields.io/badge/GitHub-mdaybhaq-FF003C?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## ⚡ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdaybhaq&show_icons=true&theme=transparent&hide_border=true&title_color=FF003C&icon_color=FF1744&text_color=666666&cache_seconds=60"/>
-</p>
-<p align="center">
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=mdaybhaq&theme=dark&stroke=EB0000&ring=EB0000&fire=EB0000&currStreakLabel=EB0000" alt="GitHub Streak" /></a>
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:8B0000,50:FF003C,100:FF4569"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,c,vscode,git,github,sublime&theme=dark&perline=6](https://skillicons.dev/icons?i=python,c,vscode,git,github,sublime\&theme=dark\&perline=6)"/>
+\</p>
 
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mdaybhaq&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github&cache_seconds=1800](https://github-readme-stats.vercel.app/api?username=mdaybhaq\&show_icons=true\&hide_border=true\&bg_color=0B1120\&title_color=38BDF8\&icon_color=38BDF8\&text_color=CBD5E1\&rank_icon=github\&cache_seconds=1800)"/>   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mdaybhaq&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&cache_seconds=1800](https://github-readme-stats.vercel.app/api/top-langs/?username=mdaybhaq\&layout=compact\&hide_border=true\&bg_color=0B1120\&title_color=38BDF8\&text_color=CBD5E1\&cache_seconds=1800)"/> \</p>
+
+\<p align="center">   \<img width="75%" src="[https://github-readme-streak-stats.herokuapp.com/?user=mdaybhaq&theme=transparent&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B](https://github-readme-streak-stats.herokuapp.com/?user=mdaybhaq\&theme=transparent\&hide_border=true\&background=0B1120\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=94A3B8\&dates=64748B)"/> \</p>
+
+---
+
+## 🌱 Current Journey
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning.
+- 💻 Developing programming fundamentals with C and Python.
+- 🧠 Exploring AI and Machine Learning.
+- 🎯 Preparing for Data Structures & Algorithms.
+- 🚀 Building projects and improving problem-solving skills.
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/mdaybhaq](https://github.com/mdaybhaq)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-mdaybhaq-0B1120?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-mdaybhaq-0B1120?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Building skills today. Creating possibilities tomorrow.\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:172554,100:0B1120&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0284C7,50:172554,100:0B1120\&height=110\&section=footer)"/>
+\</p>
